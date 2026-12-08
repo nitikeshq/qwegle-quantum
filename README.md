@@ -12,6 +12,8 @@ Under a fixed preprocessing budget and confidence target, **how much does verifi
 
 Use Python 3.10 or later. The distribution is named `qwegle-qtum`, and Python code imports `qwegle_quantum`. The default backend simulates ideal gates locally with Python's standard library and a default limit of 18 simulated qubits.
 
+Install the [published package on PyPI](https://pypi.org/project/qwegle-qtum/).
+
 ```sh
 python -m pip install qwegle-qtum
 ```
@@ -64,11 +66,11 @@ python benchmarks/native_cost.py
 python benchmarks/classical_validation.py
 ```
 
-On 72 seeded synthetic events, at 95% confidence and a target half-width of five percentage points, the learned partition averaged about 1,925 projected logical gate executions per event. The unsplit circuit averaged 15,191, frequency splitting 3,536, and greedy immediate splitting 3,894. The paired comparisons and the measured example with exact reference probability are in [circuit_budget_results.json](benchmarks/circuit_budget_results.json).
+On 72 seeded synthetic events, at 95% confidence and a target half-width of five percentage points, the learned partition averaged about 1,925 projected logical gate executions per event. The unsplit circuit averaged 15,191, frequency splitting 3,536, and greedy immediate splitting 3,894. The paired comparisons and the measured example with exact reference probability are in [circuit_budget_results.json](https://github.com/nitikeshq/qwegle-quantum/blob/main/benchmarks/circuit_budget_results.json).
 
 Gate counts are before decomposition to a device's native instructions. A multi-controlled operation counts as one logical gate. Independent quantum flag measurements have the same probability law as classical conditional samples. To establish end-to-end performance, a paper would need native gate counts and timing, realistic event families, and strong classical counters as additional evidence.
 
-The [two-qubit gate estimates](benchmarks/native_cost_results.json) apply an explicit all-to-all CNOT decomposition before device routing. The [validation study](benchmarks/classical_validation_results.json) reports repeated interval coverage, exact enumeration, classical sampling, and a matched classical estimator using the same verified partitions.
+The [two-qubit gate estimates](https://github.com/nitikeshq/qwegle-quantum/blob/main/benchmarks/native_cost_results.json) apply an explicit all-to-all CNOT decomposition before device routing. The [validation study](https://github.com/nitikeshq/qwegle-quantum/blob/main/benchmarks/classical_validation_results.json) reports repeated interval coverage, exact enumeration, classical sampling, and a matched classical estimator using the same verified partitions.
 
 ## Closest prior work
 
