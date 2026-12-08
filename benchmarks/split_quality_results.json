@@ -1,0 +1,15 @@
+{
+  "test_seeds": [
+    202602,
+    202603
+  ],
+  "examples_per_seed": 240,
+  "examples": 480,
+  "learned_oracle_optimal": 365,
+  "frequency_oracle_optimal": 287,
+  "learned_better": 107,
+  "frequency_better": 19,
+  "equal_cost": 354,
+  "learned_mean_lookahead_regret": 0.01780208333333333,
+  "frequency_mean_lookahead_regret": 0.029822916666666612
+}

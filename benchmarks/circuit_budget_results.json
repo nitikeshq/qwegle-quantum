@@ -1,0 +1,81 @@
+{
+  "synthetic_events": 72,
+  "families": [
+    "distributed_conditions",
+    "mixed_short_and_long",
+    "shared_dependency"
+  ],
+  "max_partition_splits": 4,
+  "target_half_width": 0.05,
+  "confidence": 0.95,
+  "logical_resource_estimates": {
+    "flat": {
+      "mean_shots": 738,
+      "mean_logical_gate_executions": 15190.5,
+      "mean_peak_qubits": 13.791666666666666,
+      "mean_unresolved_mass": 1.0
+    },
+    "frequency": {
+      "mean_shots": 362.9583333333333,
+      "mean_logical_gate_executions": 3536.1805555555557,
+      "mean_peak_qubits": 8.166666666666666,
+      "mean_unresolved_mass": 0.6276041666666666
+    },
+    "greedy": {
+      "mean_shots": 318.05555555555554,
+      "mean_logical_gate_executions": 3894.3333333333335,
+      "mean_peak_qubits": 7.902777777777778,
+      "mean_unresolved_mass": 0.5546875
+    },
+    "learned": {
+      "mean_shots": 210.19444444444446,
+      "mean_logical_gate_executions": 1925.3333333333333,
+      "mean_peak_qubits": 7.097222222222222,
+      "mean_unresolved_mass": 0.4487847222222222
+    }
+  },
+  "paired_logical_gate_execution_comparisons": {
+    "flat": {
+      "learned_lower": 72,
+      "equal": 0,
+      "learned_higher": 0
+    },
+    "frequency": {
+      "learned_lower": 51,
+      "equal": 19,
+      "learned_higher": 2
+    },
+    "greedy": {
+      "learned_lower": 45,
+      "equal": 17,
+      "learned_higher": 10
+    }
+  },
+  "actual_ideal_circuit_example": {
+    "exact_probability": 0.625,
+    "direct_circuit": {
+      "estimate": 0.6124661246612466,
+      "interval": [
+        0.5624737170119803,
+        0.6624585323105129
+      ],
+      "shots": 738
+    },
+    "partitioned_circuit": {
+      "estimate": 0.6378378378378379,
+      "interval": [
+        0.5879130332048246,
+        0.6877626424708512
+      ],
+      "shots": 185
+    },
+    "partitioned_cpu": {
+      "estimate": 0.6,
+      "interval": [
+        0.5500751953669867,
+        0.6499248046330133
+      ],
+      "shots": 185
+    }
+  }
+}

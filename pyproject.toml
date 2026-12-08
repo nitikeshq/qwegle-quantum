@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qwegle-quantum"
+version = "0.1.0"
+description = "Quantum event estimation with learned branching and verifiable partitions"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "Nitikesh Pattanayak" }]
+keywords = ["quantum computing", "Boolean model counting", "risk estimation"]
+
+[project.urls]
+Source = "https://github.com/nitikeshq/qwegle-quantum"
+Issues = "https://github.com/nitikeshq/qwegle-quantum/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]

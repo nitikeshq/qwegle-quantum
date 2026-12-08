@@ -1,0 +1,189 @@
+{
+  "synthetic_events": 72,
+  "families": [
+    "distributed_conditions",
+    "mixed_short_and_long",
+    "shared_dependency"
+  ],
+  "max_partition_splits": 4,
+  "target_half_width": 0.05,
+  "confidence": 0.95,
+  "model": {
+    "connectivity": "Ideal all-to-all CX connectivity, before physical routing or compiler optimization.",
+    "controlled_x": "For k=0, use local X and zero CX. For k=1, use one CX. For k>=2, compute a ladder of k-2 conjunctions into clean ancillas, flip the target with one Toffoli, and undo the ladder. This uses 2k-3 exact Toffolis and k-2 clean ancillas. Each Toffoli contributes six CX.",
+    "negative_controls": "Conjugate each zero control by two local X gates. The reported wrapper count omits cancellation and is separate from CX.",
+    "peak_width": "For each sampled residual circuit add its logical width to the maximum scratch for any of its gates. The extra clean scratch is reused across gates. Take the maximum combined width across sampled residual circuits.",
+    "executions": "Multiply each residual circuit's per-shot gate count by its existing fixed shot budget. Counts describe gates through measurement preparation and precede measurement, reset, and device overhead.",
+    "toffoli_source": "https://doi.org/10.26421/QIC9.5-6-8"
+  },
+  "summary": {
+    "flat": {
+      "mean_shots": 738,
+      "mean_logical_gate_executions": 15190.5,
+      "mean_estimated_cx_executions": 165660.5,
+      "mean_negative_control_x_executions": 29253.5,
+      "mean_peak_logical_qubits": 13.791666666666666,
+      "mean_peak_clean_scratch_qubits": 3.7916666666666665,
+      "mean_peak_decomposed_qubits": 17.583333333333332,
+      "mean_unresolved_mass": 1.0,
+      "max_peak_logical_qubits": 16,
+      "max_peak_clean_scratch_qubits": 5,
+      "max_peak_decomposed_qubits": 21
+    },
+    "frequency": {
+      "mean_shots": 362.9583333333333,
+      "mean_logical_gate_executions": 3536.1805555555557,
+      "mean_estimated_cx_executions": 14792.055555555555,
+      "mean_negative_control_x_executions": 4443.333333333333,
+      "mean_peak_logical_qubits": 8.166666666666666,
+      "mean_peak_clean_scratch_qubits": 1.5694444444444444,
+      "mean_peak_decomposed_qubits": 9.722222222222221,
+      "mean_unresolved_mass": 0.6276041666666666,
+      "max_peak_logical_qubits": 14,
+      "max_peak_clean_scratch_qubits": 5,
+      "max_peak_decomposed_qubits": 19
+    },
+    "greedy": {
+      "mean_shots": 318.05555555555554,
+      "mean_logical_gate_executions": 3894.3333333333335,
+      "mean_estimated_cx_executions": 27990.26388888889,
+      "mean_negative_control_x_executions": 5907.5,
+      "mean_peak_logical_qubits": 7.902777777777778,
+      "mean_peak_clean_scratch_qubits": 1.7083333333333333,
+      "mean_peak_decomposed_qubits": 9.583333333333334,
+      "mean_unresolved_mass": 0.5546875,
+      "max_peak_logical_qubits": 13,
+      "max_peak_clean_scratch_qubits": 4,
+      "max_peak_decomposed_qubits": 17
+    },
+    "learned": {
+      "mean_shots": 210.19444444444446,
+      "mean_logical_gate_executions": 1925.3333333333333,
+      "mean_estimated_cx_executions": 10085.888888888889,
+      "mean_negative_control_x_executions": 2581.8888888888887,
+      "mean_peak_logical_qubits": 7.097222222222222,
+      "mean_peak_clean_scratch_qubits": 1.3055555555555556,
+      "mean_peak_decomposed_qubits": 8.38888888888889,
+      "mean_unresolved_mass": 0.4487847222222222,
+      "max_peak_logical_qubits": 12,
+      "max_peak_clean_scratch_qubits": 4,
+      "max_peak_decomposed_qubits": 16
+    }
+  },
+  "paired_learned_vs_baseline": {
+    "flat": {
+      "shots": {
+        "learned_lower": 71,
+        "equal": 0,
+        "learned_higher": 1,
+        "mean_learned_minus_baseline": -527.8055555555555
+      },
+      "logical_gate_executions": {
+        "learned_lower": 72,
+        "equal": 0,
+        "learned_higher": 0,
+        "mean_learned_minus_baseline": -13265.166666666666
+      },
+      "estimated_cx_executions": {
+        "learned_lower": 72,
+        "equal": 0,
+        "learned_higher": 0,
+        "mean_learned_minus_baseline": -155574.61111111112
+      },
+      "peak_logical_qubits": {
+        "learned_lower": 72,
+        "equal": 0,
+        "learned_higher": 0,
+        "mean_learned_minus_baseline": -6.694444444444445
+      },
+      "peak_clean_scratch_qubits": {
+        "learned_lower": 72,
+        "equal": 0,
+        "learned_higher": 0,
+        "mean_learned_minus_baseline": -2.486111111111111
+      },
+      "peak_decomposed_qubits": {
+        "learned_lower": 72,
+        "equal": 0,
+        "learned_higher": 0,
+        "mean_learned_minus_baseline": -9.194444444444445
+      }
+    },
+    "frequency": {
+      "shots": {
+        "learned_lower": 49,
+        "equal": 22,
+        "learned_higher": 1,
+        "mean_learned_minus_baseline": -152.76388888888889
+      },
+      "logical_gate_executions": {
+        "learned_lower": 51,
+        "equal": 19,
+        "learned_higher": 2,
+        "mean_learned_minus_baseline": -1610.8472222222222
+      },
+      "estimated_cx_executions": {
+        "learned_lower": 51,
+        "equal": 18,
+        "learned_higher": 3,
+        "mean_learned_minus_baseline": -4706.166666666667
+      },
+      "peak_logical_qubits": {
+        "learned_lower": 29,
+        "equal": 35,
+        "learned_higher": 8,
+        "mean_learned_minus_baseline": -1.0694444444444444
+      },
+      "peak_clean_scratch_qubits": {
+        "learned_lower": 20,
+        "equal": 46,
+        "learned_higher": 6,
+        "mean_learned_minus_baseline": -0.2638888888888889
+      },
+      "peak_decomposed_qubits": {
+        "learned_lower": 29,
+        "equal": 35,
+        "learned_higher": 8,
+        "mean_learned_minus_baseline": -1.3333333333333333
+      }
+    },
+    "greedy": {
+      "shots": {
+        "learned_lower": 33,
+        "equal": 30,
+        "learned_higher": 9,
+        "mean_learned_minus_baseline": -107.86111111111111
+      },
+      "logical_gate_executions": {
+        "learned_lower": 45,
+        "equal": 17,
+        "learned_higher": 10,
+        "mean_learned_minus_baseline": -1969
+      },
+      "estimated_cx_executions": {
+        "learned_lower": 49,
+        "equal": 16,
+        "learned_higher": 7,
+        "mean_learned_minus_baseline": -17904.375
+      },
+      "peak_logical_qubits": {
+        "learned_lower": 37,
+        "equal": 24,
+        "learned_higher": 11,
+        "mean_learned_minus_baseline": -0.8055555555555556
+      },
+      "peak_clean_scratch_qubits": {
+        "learned_lower": 34,
+        "equal": 30,
+        "learned_higher": 8,
+        "mean_learned_minus_baseline": -0.4027777777777778
+      },
+      "peak_decomposed_qubits": {
+        "learned_lower": 39,
+        "equal": 22,
+        "learned_higher": 11,
+        "mean_learned_minus_baseline": -1.1944444444444444
+      }
+    }
+  }
+}
