@@ -10,7 +10,7 @@ Under a fixed preprocessing budget and confidence target, **how much does verifi
 
 ## Install and use
 
-Use Python 3.10 or later. The default backend simulates ideal gates locally with Python's standard library and a default limit of 18 simulated qubits. Install from this source directory.
+Use Python 3.10 or later. The distribution is named `qwegle-qtum`, and Python code imports `qwegle_quantum`. The default backend simulates ideal gates locally with Python's standard library and a default limit of 18 simulated qubits. Install from source.
 
 ```sh
 git clone https://github.com/nitikeshq/qwegle-quantum.git

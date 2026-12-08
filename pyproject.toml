@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "qwegle-quantum"
+name = "qwegle-qtum"
 version = "0.1.0"
 description = "Quantum event estimation with learned branching and verifiable partitions"
 readme = "README.md"
